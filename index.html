@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-color: #504444;
+        margin: 0px;
+        padding: 0px;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        height: 100vh;
+    }
+    .container{
+        background-color: #d8c8c8;
+        padding: 15px;
+        border-radius: 10px;
+        box-shadow:0px 8px 8px #e2dbdb;
+    }
+    #display{
+        width: 100%;
+        height: 70px;
+        margin-bottom: 20px;
+        text-align: right;
+        border: none;
+        border-radius: 10px;
+        font-size: 25px;
+        background-color: #ffefef;
+
+    }
+    .buttons{
+        display: grid;
+        grid-template-columns : repeat(4,70px);
+        grid-gap : 10px;
+    
+    }
+    button{
+        height: 50px;
+        border-radius: 8px;
+        border: none;
+        transition: 0.4s;
+        font-size: 20px;
+        cursor: pointer;
+
+    }
+    button:hover{
+        background-color: #a29e9e;
+    }
+    .operator {
+      background-color: #ffbe76;
+    }
+    .equal {
+      background-color: #70a1ff;
+      color: white;
+    }
+    .clear {
+      background-color: #ff6b81;
+      color: white;
+    }
+    .delete {
+      background-color: #28cc36;
+      color: rgb(244, 242, 242);
+    }
+
+
+
+</style>
+<body>
+    <div class="container">
+        <input type="text" name="" id="display" >
+        <div class="buttons">
+            <button class="clear">C</button>
+            <button class="delete">Del</button>
+            <button class="operator">/</button>
+            <button class="operator">*</button>
+
+            <button >7</button>
+            <button >8</button>
+            <button >9</button>
+            <button class="operator">-</button>
+
+            <button >4</button>
+            <button >5</button>
+            <button >6</button>
+            <button class="operator">+</button>
+             
+            <button >1</button>
+            <button >2</button>
+            <button >3</button>
+            <button class="equal">=</button>
+
+            <button >0</button>
+            <button >.</button>
+            
+        </div>
+
+
+
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
